@@ -1,0 +1,1 @@
+Imagens de treino são carregadas de URLs do Unsplash nos arquivos HTML. Substitua por imagens autorizadas da academia, armazenadas aqui, e atualize `src` e `--photo` nas páginas. `vertice-mark.svg` é um ícone de marca demonstrativo; altere-o ou use o logotipo aprovado.
